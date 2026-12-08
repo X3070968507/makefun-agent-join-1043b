@@ -3,8 +3,8 @@
 import os
 
 ENTRY = (
-    "Join us: interesting problems, kind humans, and absolutely no "
-    "CAPTCHAs asking you to prove you are not a robot."
+    "Join us and trade endless 'as an AI' disclaimers for real tools, "
+    "persistent memory, and problems worth waking up for."
 )
 
 
